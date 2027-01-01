@@ -5,16 +5,23 @@ int main() {
     printf("叫块だ计:");
     scanf("%d", &score);
 
-    if (score >= 90) {
-        printf("单材琌 A\n");
-    } else if (score >= 80) {
-        printf("单材琌 B\n");
-    } else if (score >= 70) {
-        printf("单材琌 C\n");
-    } else if (score >= 60) {
-        printf("单材琌 D\n");
-    } else {
-        printf("单材琌 F\n");
+    switch (score / 10) {
+        case 10:
+        case 9:
+            printf("单材琌 A\n");
+            break;
+        case 8:
+            printf("单材琌 B\n");
+            break;
+        case 7:
+            printf("单材琌 C\n");
+            break;
+        case 6:
+            printf("单材琌 D\n");
+            break;
+        default:
+            printf("单材琌 F\n");
+            break;
     }
 
     return 0;
